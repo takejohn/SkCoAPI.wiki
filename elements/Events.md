@@ -10,7 +10,7 @@
 | Since      | 0.1.0                    |
 | Equivalent | `CoreProtectPreLogEvent` |
 
-Fired when a CoreProtect logger is about to log an action.
+Fired when a CoreProtect logger is about to log an action.  
 Cancellable.
 
 ---
