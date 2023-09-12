@@ -6,7 +6,7 @@ test [the] CoreProtect API
 |            |                            |
 |:----------:|:---------------------------|
 | Since      | 0.1.0                      |
-| Equivalent | `CoreProtectAPI#testAPI()` |
+| Equivalent | `CoreProtectAPI.testAPI()` |
 
 Prints out "[CoreProtect] API Test Successful." in the server console.
 
@@ -20,7 +20,7 @@ log [that] %string% (said|sent [the] message) %string%
 |            |                            |
 |:----------:|:---------------------------|
 | Since      | 0.1.0                      |
-| Equivalent | `CoreProtectAPI#logChat()` |
+| Equivalent | `CoreProtectAPI.logChat()` |
 
 ---
 
@@ -32,7 +32,7 @@ log [that] %player% executed [[the] command] %string%
 |            |                               |
 |:----------:|:------------------------------|
 | Since      | 0.1.0                         |
-| Equivalent | `CoreProtectAPI#logCommand()` |
+| Equivalent | `CoreProtectAPI.logCommand()` |
 
 ---
 
@@ -44,7 +44,7 @@ log [that] %string% (placed|built) %block data% at %location%
 |            |                                 |
 |:----------:|:--------------------------------|
 | Since      | 0.1.0                           |
-| Equivalent | `CoreProtectAPI#logPlacement()` |
+| Equivalent | `CoreProtectAPI.logPlacement()` |
 
 Logs a block as being placed.
 
@@ -58,7 +58,7 @@ log [that] %string% (broke|removed) %block data% at %location%
 |            |                               |
 |:----------:|:------------------------------|
 | Since      | 0.1.0                         |
-| Equivalent | `CoreProtectAPI#logRemoval()` |
+| Equivalent | `CoreProtectAPI.logRemoval()` |
 
 Logs a block as being removed/broken, and log the block's inventory (if applicable).
 
@@ -72,7 +72,7 @@ log [that] %string% made [a] transaction [to [a] container] at %location%
 |            |                                            |
 |:----------:|:-------------------------------------------|
 | Since      | 0.1.0                                      |
-| Equivalent | `CoreProtectAPI#logContainerTransaction()` |
+| Equivalent | `CoreProtectAPI.logContainerTransaction()` |
 
 Logs any transactions made to a block's inventory immediately after calling the method.
 
@@ -86,7 +86,7 @@ log [that] %string% interacted [[a] block] at %location%
 |            |                                   |
 |:----------:|:----------------------------------|
 | Since      | 0.1.0                             |
-| Equivalent | `CoreProtectAPI#logInteraction()` |
+| Equivalent | `CoreProtectAPI.logInteraction()` |
 
 Logs a block as having been interacted with.
 

@@ -6,7 +6,7 @@
 |            |                              |
 |:----------:|:-----------------------------|
 | Since      | 0.1.0                        |
-| Equivalent | `CoreProtectAPI#isEnabled()` |
+| Equivalent | `CoreProtectAPI.isEnabled()` |
 
 Checks if the server has the CoreProtect API enabled, and false if it does not.
 
@@ -34,7 +34,7 @@ Checks If the block is currently rolled back or not.
 |            |                              |
 |:----------:|:-----------------------------|
 | Since      | 0.1.0                        |
-| Equivalent | `CoreProtectAPI#hasPlaced()` |
+| Equivalent | `CoreProtectAPI.hasPlaced()` |
 
 Checks if a user has already placed a block at the location within the specified time limit.
 
@@ -48,7 +48,7 @@ Checks if a user has already placed a block at the location within the specified
 |            |                               |
 |:----------:|:------------------------------|
 | Since      | 0.1.0                         |
-| Equivalent | `CoreProtectAPI#hasRemoved()` |
+| Equivalent | `CoreProtectAPI.hasRemoved()` |
 
 Checks if a user has already removed a block at the location within the specified time limit.
 
