@@ -1,3 +1,5 @@
+[SkCoAPI Wiki](/Home.md) > **Types**
+
 ## CoreProtect Log
 ```
 coreprotect[ ]log[s]

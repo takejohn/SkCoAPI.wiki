@@ -1,3 +1,5 @@
+[SkCoAPI Wiki](/Home.md) > **Expressions**
+
 ## API Version
 ```skript
 [the] CoreProtect API['s] version
