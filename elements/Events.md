@@ -1,5 +1,3 @@
-# Events
-
 ## On CoreProtect Logging
 ```skript
 [on] CoreProtect log[ging] [(for %strings%|[an] action [by %strings%])]

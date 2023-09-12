@@ -1,5 +1,3 @@
-# Expressions
-
 ## API Version
 ```skript
 [the] CoreProtect API['s] version

@@ -1,5 +1,3 @@
-# Effects
-
 ## Test CoreProtect API
 ```skript
 test [the] CoreProtect API

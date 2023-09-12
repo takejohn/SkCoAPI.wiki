@@ -1,5 +1,3 @@
-# Conditions
-
 ## Is Enabled
 ```
 [the] CoreProtect API is[(n't| not)] (enabled|disabled)

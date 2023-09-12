@@ -1,7 +1,3 @@
-# SkCoAPI
-
-## Overview
-
 SkCoAPI is an adapter of CoreProtect API v9 for Skript.
 
 Refer [CoreProtect API v9 Documentation](https://docs.coreprotect.net/api/version/v9/) for information of each Java method.

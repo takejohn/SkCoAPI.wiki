@@ -1,5 +1,3 @@
-# Types
-
 ## CoreProtect Log
 ```
 coreprotect[ ]log[s]
