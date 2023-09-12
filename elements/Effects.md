@@ -1,4 +1,4 @@
-[SkCoAPI Wiki](/Home.md) > **Effects**
+[SkCoAPI Wiki](https://github.com/takejohn/SkCoAPI/wiki) > **Effects**
 
 ## Test CoreProtect API
 ```skript

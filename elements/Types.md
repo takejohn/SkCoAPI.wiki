@@ -1,4 +1,4 @@
-[SkCoAPI Wiki](/Home.md) > **Types**
+[SkCoAPI Wiki](https://github.com/takejohn/SkCoAPI/wiki) > **Types**
 
 ## CoreProtect Log
 ```

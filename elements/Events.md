@@ -1,4 +1,4 @@
-[SkCoAPI Wiki](/Home.md) > **Events**
+[SkCoAPI Wiki](https://github.com/takejohn/SkCoAPI/wiki) > **Events**
 
 ## On CoreProtect Logging
 ```skript

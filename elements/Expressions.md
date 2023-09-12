@@ -1,4 +1,4 @@
-[SkCoAPI Wiki](/Home.md) > **Expressions**
+[SkCoAPI Wiki](https://github.com/takejohn/SkCoAPI/wiki) > **Expressions**
 
 ## API Version
 ```skript

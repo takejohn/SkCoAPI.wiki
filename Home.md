@@ -13,8 +13,8 @@ Refer [CoreProtect API v9 Documentation](https://docs.coreprotect.net/api/versio
 
 ## Documentation
 
-* [Events](/elements/Events.md)
-* [Conditions](/elements/Conditions.md)
-* [Effects](/elements/Effects.md)
-* [Expressions](/elements/Expressions.md)
-* [Types](/elements/Types.md)
+* [Events](https://github.com/takejohn/SkCoAPI/wiki/Events)
+* [Conditions](https://github.com/takejohn/SkCoAPI/wiki/Conditions)
+* [Effects](https://github.com/takejohn/SkCoAPI/wiki/Effects)
+* [Expressions](https://github.com/takejohn/SkCoAPI/wiki/Expressions)
+* [Types](https://github.com/takejohn/SkCoAPI/wiki/Types)

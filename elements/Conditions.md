@@ -1,4 +1,4 @@
-[SkCoAPI Wiki](/Home.md) > **Conditions**
+[SkCoAPI Wiki](https://github.com/takejohn/SkCoAPI/wiki) > **Conditions**
 
 ## Is Enabled
 ```
