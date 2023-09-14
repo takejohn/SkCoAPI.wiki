@@ -79,7 +79,7 @@ restore [action] (data|logs) in [last] %timespan% [for %strings%] [except for %s
 | Equivalent  | Every element of `CoreProtectAPI#performRestore()` parsed by `CoreProtectAPI#parseResult()` |
 
 Performs a restore.  
-Objects specified with `on` and `expect on` can be Entity Data, Entity Types, Item Types or Block Data.
+Objects specified with `on` and `expect on` can be Entity Types, Item Types or Block Data.
 
 ---
 
