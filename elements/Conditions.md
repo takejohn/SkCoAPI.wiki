@@ -50,7 +50,7 @@ Checks if a user has already placed a block at the location within the specified
 |            |                               |
 |:----------:|:------------------------------|
 | Since      | 0.1.0                         |
-| Equivalent | `CoreProtectAPI.hasRemoved()` |
+| Equivalent | `CoreProtectAPI#hasRemoved()` |
 
 Checks if a user has already removed a block at the location within the specified time limit.
 

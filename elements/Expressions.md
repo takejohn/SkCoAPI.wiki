@@ -10,7 +10,7 @@
 |:-----------:|:------------------------------|
 | Since       | 0.1.0                         |
 | Return Type | Integer                       |
-| Equivalent  | `CoreProtectAPI.APIVersion()` |
+| Equivalent  | `CoreProtectAPI#APIVersion()` |
 
 The version of CoreProtect API.
 
@@ -43,7 +43,7 @@ lookup [action] (data|logs) in [last] %timespan% [for %strings%] [except for %st
 |:-----------:|:-------------------------------------------------------------------------------------------|
 | Since       | 0.1.0                                                                                      |
 | Return type | CoreProtect Log                                                                            |
-| Equivalent  | Every element of `CoreProtectAPI.performLookup()` parsed by `CoreProtectAPI.parseResult()` |
+| Equivalent  | Every element of `CoreProtectAPI#performLookup()` parsed by `CoreProtectAPI#parseResult()` |
 
 Performs a lookup.  
 Objects specified with `on` and `expect on` can be Entity Types, Item Types or Block Data.
@@ -59,7 +59,7 @@ rollback [action] (data|logs) in [last] %timespan% [for %strings%] [except for %
 |:-----------:|:---------------------------------------------------------------------------------------------|
 | Since       | 0.1.0                                                                                        |
 | Return type | CoreProtect Log                                                                              |
-| Equivalent  | Every element of `CoreProtectAPI.performRollback()` parsed by `CoreProtectAPI.parseResult()` |
+| Equivalent  | Every element of `CoreProtectAPI#performRollback()` parsed by `CoreProtectAPI#parseResult()` |
 
 Performs a rollback.  
 Must be called async.  
@@ -76,7 +76,7 @@ restore [action] (data|logs) in [last] %timespan% [for %strings%] [except for %s
 |:-----------:|:--------------------------------------------------------------------------------------------|
 | Since       | 0.1.0                                                                                       |
 | Return type | CoreProtect Log                                                                             |
-| Equivalent  | Every element of `CoreProtectAPI.performRestore()` parsed by `CoreProtectAPI.parseResult()` |
+| Equivalent  | Every element of `CoreProtectAPI#performRestore()` parsed by `CoreProtectAPI#parseResult()` |
 
 Performs a restore.  
 Objects specified with `on` and `expect on` can be Entity Data, Entity Types, Item Types or Block Data.
@@ -92,7 +92,7 @@ lookup [action] (data|logs) on %block% in [last] %timespan%
 |:-----------:|:-----------------------------------------------------------------------------------------|
 | Since       | 0.1.0                                                                                    |
 | Return type | CoreProtect Log                                                                          |
-| Equivalent  | Every element of `CoreProtectAPI.blockLookup()` parsed by `CoreProtectAPI.parseResult()` |
+| Equivalent  | Every element of `CoreProtectAPI#blockLookup()` parsed by `CoreProtectAPI#parseResult()` |
 
 Performs a full lookup on a single block.
 
@@ -107,7 +107,7 @@ lookup session[s] [(data|logs)] for %string% in[ last] %timespan%
 |:-----------:|:-------------------------------------------------------------------------------------------|
 | Since       | 0.1.0                                                                                      |
 | Return type | CoreProtect Log                                                                            |
-| Equivalent  | Every element of `CoreProtectAPI.sessionLookup()` parsed by `CoreProtectAPI.parseResult()` |
+| Equivalent  | Every element of `CoreProtectAPI#sessionLookup()` parsed by `CoreProtectAPI#parseResult()` |
 
 Performs a session lookup on a single player.
 
@@ -122,7 +122,7 @@ lookup [consumer] queue on %block%
 |:-----------:|:-----------------------------------------------------------------------------------------|
 | Since       | 0.1.0                                                                                    |
 | Return type | CoreProtect Log                                                                          |
-| Equivalent  | Every element of `CoreProtectAPI.queueLookup()` parsed by `CoreProtectAPI.parseResult()` |
+| Equivalent  | Every element of `CoreProtectAPI#queueLookup()` parsed by `CoreProtectAPI#parseResult()` |
 
 Searches the consumer queue for changes on a block not yet saved in the database.
 
